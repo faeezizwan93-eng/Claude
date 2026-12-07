@@ -25,7 +25,7 @@ Token permissions: `ads_management`, `ads_read`, `business_management`,
 - **Claude cloud:** use the environment **"Pendekar Meta Ads"**. The token is saved there as a
   Network secret for `graph.facebook.com` (header `Authorization: Bearer …`) and is added to
   requests automatically. Nothing else to set up.
-- **Locally:** `export META_ACCESS_TOKEN=...` before running (or put it in a `.env` file, which is git-ignored).
+- **Locally:** copy `.env.example` to `.env` in the repo folder and paste the token after `META_ACCESS_TOKEN=`. `.env` is git-ignored, so it never goes to GitHub.
 
 ## Check the connection
 

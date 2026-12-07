@@ -4,7 +4,8 @@
 Token handling (the token is NEVER stored in this repo):
   * Claude cloud environment "Pendekar Meta Ads": the token is a Network secret
     for graph.facebook.com and is attached to requests automatically. No setup.
-  * Running locally: export META_ACCESS_TOKEN=<system user token> first.
+  * Running locally: copy .env.example to .env and paste the token there
+    (.env is git-ignored), or export META_ACCESS_TOKEN=<token>.
 
 Usage:
   python3 pendekar/meta_check.py          # human-readable report
@@ -21,6 +22,16 @@ BUSINESS_ID = "1344965029019006"  # Pendekar Tradisi Resources
 EXPECTED_AD_ACCOUNT = "Razi SuamiSihat 1"
 ACCOUNT_STATUS = {1: "active", 2: "disabled", 3: "unsettled", 7: "pending review",
                   9: "in grace period", 100: "pending closure", 101: "closed"}
+
+
+def load_dotenv():
+    """Read META_ACCESS_TOKEN from a local, git-ignored .env file if present."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".env")
+    if os.path.exists(path):
+        for line in open(path):
+            k, _, v = line.strip().partition("=")
+            if k == "META_ACCESS_TOKEN" and v and not os.environ.get(k):
+                os.environ[k] = v.strip().strip('"').strip("'")
 
 
 def get(path):
@@ -41,6 +52,7 @@ def get(path):
 
 
 def main():
+    load_dotenv()
     b = BUSINESS_ID
     data = {
         "me": get("me?fields=name,id"),
