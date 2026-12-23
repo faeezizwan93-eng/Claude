@@ -84,6 +84,4 @@ function render(t){let r=`<defs><linearGradient id="q" x1="0" y1="0" x2="0" y2="
  r+=big(t,T[4]+.4,e[4],540,290,'30 kapsul',100,'#168C95')+big(t,T[4]+1.1,e[4],540,440,'= cukup sebulan',88,C.yel,C.ink,-2);
  if(t>=T[5]){r+=big(t,T[5]+.6,99,540,290,'Baru boleh tekan',84,C.ink)+big(t,T[5]+1.0,99,540,440,'BEG KUNING',124,C.yel,C.ink,-2)+big(t,T[5]+3.6,99,540,590,'Baca label dulu, okay?',60,'#168C95');
   if(t>T[5]+1.2)r+=g(190,1390+Math.abs(Math.sin(t*5))*-46,1,0,pa('M-34-150H34V-20H92L0 84L-92-20H-34Z',C.yel,`stroke="${C.ink}" stroke-width="12" stroke-linejoin="round"`));}
- const d=t>=T[5]+3.6?['Suplemen makanan, bukan ubat.','Hamil, menyusu atau ada penyakit? Tanya doktor.']:['Suplemen makanan, bukan ubat','Video affiliate · Suara AI'];
- r+=rc(t>=T[5]?300:190,1490,t>=T[5]?660:620,96,24,'#120c22bb')+d.map((x,i)=>tx(x,t>=T[5]?630:500,1528+i*42,t>=T[5]?27:30,'#fff',600)).join('');
  document.getElementById('v').innerHTML=r}
