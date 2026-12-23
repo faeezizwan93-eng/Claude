@@ -28,8 +28,13 @@ def E(i,k): return [
  S('ungu','BEG KUNING','Ada soalan?','Komen kat bawah',[f'{k}@280 happy wave','say@330,700:Tanya je!','beg'],'Ada soalan, komen je. Nak beli, tekan beg kuning.'),
 ][i]
 R=[]
+from santai import AB,C2,D2,E2
 LEAD={}
-def V(slug,k,a,b,c,d,e): LEAD[len(R)+1]=k;R.append((slug,[S(*a),S(*b),C(c,k),D(d,k),E(e,k)]))
+def V(slug,k,a,b,c,d,e): 
+    LEAD[len(R)+1]=k;v=[S(*a),S(*b),C(c,k),D(d,k),E(e,k)]
+    if k[0] in 'wn':   # led by a woman: use the chattier lines
+        for x,say in zip(v,(*AB[slug],C2[c],D2[d],E2[e])): x['say']=say
+    R.append((slug,v))
 H='SITUASI';I='TAHUKAH?'
 V('lupa-makan','w1',('ruang',H,'Dah makan suplemen?','Alamak, lupa lagi!',['w1@270 mad hip','m1@810 wow shrug','say@270:Dah makan?','say@800:Lupa lagi!'],'[curious] Abang, dah makan suplemen? Alamak... lupa lagi!'),
  ('dapur','TIP','Letak tepi meja makan','Nampak, baru ingat',['m1@270 happy r','jar@760,900,1.4'],'Simpan dalam laci, memang la lupa. Letak tepi meja makan.'),0,0,0)

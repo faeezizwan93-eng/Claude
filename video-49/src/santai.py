@@ -1,0 +1,37 @@
+# Looser, chattier lines for the videos led by a woman (voice: Aisyah). Facts are the same as in scripts.py.
+C2=["Okay, ni Infinity Probiotics Plus. Suplemen makanan, dia dalam bentuk kapsul je.","Haa, yang ni Infinity Probiotics Plus. Sebotol tu, ada tiga puluh kapsul.","Dalam Infinity Probiotics Plus ni kan, ada enam jenis bakteria baik tau.","Kenalkan, Infinity Probiotics Plus. Kotak dia putih, botol kaca macam ni.","Infinity Probiotics Plus ni, dia ada bakteria baik, campur inulin. Inulin tu sejenis serat.","Ni ha, Infinity Probiotics Plus. Comel je botol dia."]
+D2=["Orang dewasa, sebiji je sehari. Lepas makan, eh.","Sehari sebiji kan, so satu botol, cukup la sebulan.","Sebiji tu, ada seratus miligram inulin. Serat la tu.","Kulit kapsul dia pun jenis sayuran. Tengok, ada tulis kat label.","Tapi kan, sebelum makan, baca label dulu tau. Ramuan, dos, tarikh luput.","Kalau ada penyakit, ke tengah makan ubat, tanya doktor dulu tau.","Tapi ingat eh, ni suplemen je. Bukan ubat.","Tak payah bancuh apa-apa pun. Telan je dengan air.","Nombor MAL ada kat kotak. Korang semak la sendiri."]
+E2=["[cheerful] Nak tengok harga? Tekan la beg kuning kat bawah ni.","[cheerful] Link dia aku dah letak dah. Tekan je beg kuning tu.","Kalau berminat, tekan la beg kuning. Baca detail dia dulu tau.","Belum nak beli pun takpe. Tekan beg kuning, simpan dulu je.","Banding harga dulu pun takpe. Beg kuning ada kat bawah ni ha.","[cheerful] Ada soalan, komen je tau. Nak beli, tekan beg kuning."]
+AB={
+'lupa-makan':("[annoyed] Abang... dah makan suplemen ke belum? [sighs] Alamak, lupa lagi la tu!","Dah kalau simpan dalam laci, memang la lupa. Letak la tepi meja makan."),
+'laci-penuh':("[sighs] Tengok laci aku ni... penuh suplemen. Satu pun tak pernah habis.","Okay, pilih satu je dulu. Habiskan, baru fikir nak beli lain."),
+'nenek-tanya':("[curious] Nenek aku tanya... cu, benda dalam botol ni apa, cu?","[laughs] Suplemen la, nek. Bukan gula-gula tau!"),
+'packing-travel':("[curious] Eh, bila packing nak travel kan, apa yang korang selalu tertinggal?","Aku buat senarai siap-siap. Charger, ubat sendiri, suplemen. Tepek kat beg."),
+'pening-pilih':("Pergi kedai nak beli suplemen, tengok rak... [sighs] ya Allah, pening.","Senang je sebenarnya. Cek ramuan, cek dos, cek nombor MAL."),
+'berapa-lama':("Ni soalan ramai lupa nak tanya. Satu botol tu, tahan berapa lama?","Kira je. Jumlah kapsul, bahagi berapa biji sehari. Itu je."),
+'enam-kawan':("[curious] Cuba teka. Dalam sebiji kapsul ni, ada berapa jenis bakteria?","Dua? Salah. Empat? [laughs] Salah jugak!"),
+'bakteria-jahat':("Ramai ingat, semua bakteria tu jahat kan? Eh, tak la.","Yogurt yang korang makan tu pun, bakteria la yang tolong buat."),
+'kulit-kapsul':("[curious] Eh, pernah terfikir tak, kulit kapsul tu dibuat dari apa?","Ada yang gelatin, ada yang jenis sayuran. Tu yang kena baca label."),
+'hadiah-mak':("Nak hadiahkan mak suplemen? Kejap kejap, tanya dia satu benda dulu.","Mak ada makan ubat apa-apa tak? Kalau ada, tunjuk label kat ahli farmasi."),
+'baca-review':("Korang beli online, baca review tak? Ke tengok bintang je? [chuckles]","Cari yang ada gambar tau. Yang cerita pengalaman dia betul-betul."),
+'member-tanya':("[laughs] Kawan aku ni, asyik tanya, mana link, mana link. Kejap la!","Haa, aku letak kat sini je. Tak payah dah scroll chat lama."),
+'lepas-dinner':("Dinner dah settle, pinggan pun dah angkat. Eh kejap, ada satu benda lagi.","Tumpang je dengan tabiat yang dah ada. Baru senang nak istiqamah."),
+'bukan-ganti-sayur':("[annoyed] Dah makan suplemen, tak payah makan sayur? Eh eh, mana boleh!","Pinggan tu kena betul dulu. Suplemen, kemudian."),
+'waktu-puasa':("[curious] Eh, kalau tengah puasa kan, suplemen ni nak makan bila?","Lepas berbuka boleh, lepas sahur pun boleh. Pilih satu je tau."),
+'jauh-dari-anak':("Rumah ada anak kecil? Eh, suplemen jangan letak merata-rata tau.","Budak nampak, dia ingat gula-gula. Simpan tinggi sikit, dalam kabinet."),
+'ibu-mengandung':("Kalau tengah mengandung, ke menyusu, jangan tekan beli dulu tau.","Snap gambar label tu, tunjuk kat doktor masa check up."),
+'cek-mal':("Eh eh, jangan beli suplemen dulu, selagi tak cek nombor ni.","Nombor MAL. Cari kat kotak dia, lepas tu semak kat laman N.P.R.A."),
+'parcel-sampai':("[excited] Yeay, parcel dah sampai! Eh kejap, jangan terus makan.","Cek tarikh luput dulu, cek seal, scan hologram dia."),
+'nama-kedai':("Sebelum tekan bayar tu kan, korang tengok tak nama kedai dia?","Tengok nama kedai, rating dia, polisi pulangan dia. Baru bayar."),
+'siapa-makan':("[annoyed] Eh... siapa makan kapsul aku ni? Semalam banyak lagi kot!","[chuckles] Okay okay, nak aman, seorang satu botol. Senang kira."),
+'housemate':("[sighs] Duduk rumah sewa ni, barang memang suka hilang sendiri kan?","Tulis je nama, tampal kat botol. Confirm orang segan. [laughs]"),
+'wfh-snek':("Kerja dari rumah ni kan, meja ke dapur... [chuckles] tiga langkah je.","Cuba letak air kosong atas meja tu. Bukan keropok sebalang."),
+'pergi-kenduri':("[laughs] Pergi kenduri, nasi satu gunung. Lepas tu, tambah lagi.","Ambil la sikit dulu. Sayur dengan acar tu, ambil sekali."),
+'geng-kopi':("Kopi dah masuk cawan ketiga. Air kosong? [chuckles] Belum lagi.","Cuba la selang-seli. Satu kopi, satu air kosong."),
+'tiga-soalan':("Okay, tiga soalan kena jawab, sebelum beli apa-apa suplemen.","Aku perlu ke? Boleh istiqamah ke? Muat bajet ke?"),
+'pov-kapsul':("[cheerful] Hai korang! Aku kapsul. Duduk dalam botol kaca, gelap gila.","Adik-beradik aku ramai tau. Tiga puluh, semua dalam satu botol. [laughs]"),
+'shift-kerja':("Kenalkan, geng enam sekawan. Nama dia... [laughs] susah nak sebut!","Tak percaya? Cuba baca label dia kuat-kuat. Terbelit lidah tau."),
+'baru-nak-mula':("Baru nak mula jaga makan? Jangan la ubah semua sekali gus.","Air kosong dulu, lepas tu tambah sayur. Suplemen, kalau perlu je."),
+'ringkas-20-saat':("Okay, bagi aku dua puluh saat. Aku cerita semua, laju-laju.","Tiga puluh kapsul, sebiji sehari, lepas makan. Haa, dah!"),
+'peti-ais':("[curious] Suplemen ni kan, kena simpan dalam peti ais ke, atas meja je?","Tengok label, cari perkataan storage. Ikut je apa dia tulis."),
+}

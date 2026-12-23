@@ -1,7 +1,7 @@
 import json,subprocess,os,base64,wave,re,sys,shutil,concurrent.futures as cf
 import numpy as np
 from scripts import R,LEAD
-MALE,FEMALE='3jxi1CZwNEucz07D3nOw','cgSgspJ2msm6clMCkdW9'
+MALE,FEMALE='3jxi1CZwNEucz07D3nOw','OKXs3meiBjKES3o87ubz'
 spell=lambda t:t.replace('suplemen','supplement').replace('Suplemen','Supplement')   # said this way, shown as 'suplemen'
 show=lambda t:t.replace('supplement','suplemen').replace('Supplement','Suplemen')
 sr=44100;OUT='/home/user/Claude/video-49/'
@@ -13,7 +13,7 @@ def wr(f,y):
 def voice(i):
     slug,sc=R[i-1];segs=[spell(s['say']) for s in sc];vid=MALE if LEAD[i][0] in 'ma' else FEMALE;text='\n\n'.join(segs);f=f'n/{i}.json'
     if not os.path.exists(f):
-        c=subprocess.run(['curl','-s','-m','100','-D',f+'.h','-o',f+'.t','-w','%{http_code}','-X','POST',f'https://api.elevenlabs.io/v1/text-to-speech/{vid}/with-timestamps?output_format=mp3_44100_128','-H','content-type: application/json','-d',json.dumps({'text':text,'model_id':'eleven_v4','language_code':'ms','voice_settings':{'stability':.5,'similarity_boost':.75}})],capture_output=True,text=True).stdout
+        c=subprocess.run(['curl','-s','-m','100','-D',f+'.h','-o',f+'.t','-w','%{http_code}','-X','POST',f'https://api.elevenlabs.io/v1/text-to-speech/{vid}/with-timestamps?output_format=mp3_44100_128','-H','content-type: application/json','-d',json.dumps({'text':text,'model_id':'eleven_v4','language_code':'ms','voice_settings':{'stability':.5 if vid==MALE else 0.0,'similarity_boost':.75}})],capture_output=True,text=True).stdout
         if c!='200': return i,c,open(f+'.t').read()[:200] if os.path.exists(f+'.t') else ''
         os.rename(f+'.t',f)
     d=json.load(open(f));A=d['alignment'];S,E=A['character_start_times_seconds'],A['character_end_times_seconds']
