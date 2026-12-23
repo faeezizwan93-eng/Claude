@@ -79,7 +79,7 @@ function render(t){let r=`<defs><linearGradient id="q" x1="0" y1="0" x2="0" y2="
  r+=t<e[0]?g(540,310,wob(t),-3,big(9,0,99,0,0,'JANGAN beli',132,C.coral))+g(540,480,1,2,big(9,0,99,0,0,'dulu!',120,C.yel,C.ink)):'';
  r+=big(t,2.0,e[0],500,1400,'Tengok sampai habis',58,C.ink);
  r+=big(t,T[1]+.25,e[1],540,290,'Infinity Probiotics Plus',72,'#168C95')+big(t,T[1]+2.6,e[1],540,440,'30 kapsul',100,C.yel,C.ink,-2);
- r+=big(t,T[2]+.1,e[2],540,260,'Dalam sebiji kapsul',72,C.ink)+row(t,T[2]+1.3,e[2],400,'6 jenis bakteria baik')+row(t,T[2]+3.1,e[2],555,'Inulin (serat) 100 mg');
+ r+=big(t,T[2]+.1,e[2],540,260,'Dalam sebiji kapsul',72,C.ink)+row(t,T[2]+.1,e[2],985,'6 jenis bakteria baik')+row(t,T[2]+3.1,e[2],1135,'Inulin (serat) 100 mg');
  r+=big(t,T[3]+1.3,e[3],540,290,'Sebiji sehari',112,C.yel,C.ink,-2)+big(t,T[3]+2.8,e[3],540,450,'Dewasa, lepas makan',68,C.ink);
  r+=big(t,T[4]+.4,e[4],540,290,'30 kapsul',100,'#168C95')+big(t,T[4]+1.1,e[4],540,440,'= cukup sebulan',88,C.yel,C.ink,-2);
  if(t>=T[5]){r+=big(t,T[5]+.6,99,540,290,'Baru boleh tekan',84,C.ink)+big(t,T[5]+1.0,99,540,440,'BEG KUNING',124,C.yel,C.ink,-2)+big(t,T[5]+3.6,99,540,590,'Baca label dulu, okay?',60,'#168C95');
