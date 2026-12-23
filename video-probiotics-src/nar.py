@@ -4,13 +4,13 @@ sr=44100;D='/home/user/Claude/'
 body=[(8.15,"Jaga makan dulu, okay?"),(10.25,"Usus kita ni ada bakteria baik tau, kena jaga."),(13.15,"Infinity Probiotics Plus ni, ada enam strain probiotik, campur inulin."),(18.1,"Sehari sebiji je, lepas makan."),(21.2,"Satu botol tiga puluh biji, cukup sebulan."),(25.15,"Nak tengok harga hari ni? Tekan je beg kuning tu.")]
 ina=[(3.35,"[sighs] Kak Ina pun sama. Makan lewat, sayur kurang, air pun... tak cukup.")]
 V={'1':(29,'a.wav','video-probiotics-perut-penuh',[(.1,"[curious] Baru makan sikit je... tapi perut dah rasa penuh?")]+ina+body),
-'2':(29,'a.wav','video-probiotics-hook2-baju-ketat',[(.1,"[curious] Pagi tadi baju muat je... malam, eh, dah rasa ketat?")]+ina+body),
+'2':(29,'a.wav','video-probiotics-hook2-baju-ketat',[(.1,"[curious] Pagi baju muat je... malam dah rasa ketat?"),(3.35,"[sighs] Kak Ina pun sama. Makan lewat, kurang sayur, kurang air.")]+body),
 '3':(29,'a.wav','video-probiotics-hook3-tengok-label',[(.1,"[curious] Nak beli probiotik? Kejap, tengok tiga benda ni dulu."),(3.45,"Baca label. Strain dia apa, cara makan macam mana, nombor MAL ada tak.")]+body),
 '4':(28.5,'a2.wav','video-semak-label-suplemen',[(.1,"[curious] Selalu beli suplemen online? Kejap, semak tiga benda ni dulu."),(3.6,"Satu, nombor MAL. Cari kat laman N.P.R.A., nama dia mesti sama."),(8.8,"Dua, scan hologram tu, guna app rasmi K.K.M."),(14,"Tiga, tengok ejaan kat label. Nama syarikat pun salah eja? Haa, hati-hati."),(19.8,"Kalau rasa ragu, jangan makan dulu. Tanya jenama, atau ahli farmasi."),(24.25,"[warmly] Simpan video ni sebelum beli. Share dengan mak ayah sekali.")])}
 def rd(f):
     w=wave.open(f);return np.frombuffer(w.readframes(w.getnframes()),'<i2').astype(float)/32768
 def go(k):
-    dur,mus,name,segs=V[k];segs=[(t,s.replace('biotik','byeotic')) for t,s in segs];f=f'n/{k}.json';text='\n\n'.join(s for _,s in segs)
+    dur,mus,name,segs=V[k];segs=[(t,s.replace('biotik','byiotic')) for t,s in segs];f=f'n/{k}.json';text='\n\n'.join(s for _,s in segs)
     if not os.path.exists(f):
         c=subprocess.run(['curl','-s','-m','90','-o',f,'-w','%{http_code}','-X','POST','https://api.elevenlabs.io/v1/text-to-speech/3jxi1CZwNEucz07D3nOw/with-timestamps?output_format=mp3_44100_128','-H','content-type: application/json','-d',json.dumps({'text':text,'model_id':'eleven_v3','language_code':'ms','voice_settings':{'stability':0.5,'similarity_boost':0.75}})],capture_output=True,text=True).stdout
         if c!='200': e=open(f).read()[:300];os.remove(f);return k,c,e
