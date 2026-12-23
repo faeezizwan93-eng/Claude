@@ -4,7 +4,7 @@ from scripts import R,LEAD
 MALE,FEMALE='3jxi1CZwNEucz07D3nOw','OKXs3meiBjKES3o87ubz'
 spell=lambda t:t.replace('suplemen','supplement').replace('Suplemen','Supplement')   # said this way, shown as 'suplemen'
 show=lambda t:t.replace('supplement','suplemen').replace('Supplement','Suplemen')
-sr=44100;OUT='/home/user/Claude/video-49/'
+sr=44100;OUT=os.environ.get('OUT','/home/user/Claude/video-49/')
 os.makedirs('n',exist_ok=True);os.makedirs(OUT,exist_ok=True)
 def rd(f):
     w=wave.open(f);return np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768

@@ -134,9 +134,13 @@ V('ringkas-20-saat','w2',('kuning','RINGKAS','20 saat je','Semua kena tahu',['w2
  ('teal','RINGKAS','30 kapsul','Sebiji sehari, lepas makan',['list@0,640:30 kapsul sebotol|Sebiji sehari|Lepas makan'],'Tiga puluh kapsul, sebiji sehari, lepas makan. Dah.'),4,5,1)
 V('peti-ais','w1',('dapur','SOALAN','Simpan dalam peti ais?','Ke atas meja je?',['w1@280 wow think','jar@770,900,1.6'],'[curious] Suplemen ni, kena simpan dalam peti ais ke, atas meja je?'),
  ('kedai','JAWAB','Tengok label','Cari "Storage"',['w1@280 happy r','label@760,860,1.9','mag@830,980,1'],'Tengok label, cari perkataan storage. Ikut je apa dia tulis.'),1,3,0)
-assert len(R)==49 and len({r[0] for r in R})==49,len(R)
+from racun import N
+for i in sorted(N):   # sales rewrites replace the older script with the same number; 50 is new
+    if i>len(R): R.append(None)
+    R[i-1]=(N[i][0],N[i][2]);LEAD[i]=N[i][1]
+assert len(R)==50 and len({r[0] for r in R})==50,len(R)
 if __name__=='__main__':
     import json
-    n=[sum(len(s['say']) for s in v)+8 for _,v in R];print('chars total',sum(n),'avg',sum(n)/49,'max',max(n))
+    n=[sum(len(s['say']) for s in v)+8 for _,v in R];print('chars total',sum(n),'avg',sum(n)/50,'max',max(n))
     # preview specs with evenly spaced scenes
     json.dump([dict(id=i+1,slug=s,sc=v,st=[0,4,8,12,16,20.5],cap=[dict(a=k*4+1,b=k*4+4,w=[dict(t='contoh',a=k*4+1),dict(t='sari',a=k*4+2),dict(t='kata',a=k*4+3)]) for k in range(5)]) for i,(s,v) in enumerate(R)],open('prev.json','w'))

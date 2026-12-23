@@ -1,395 +1,403 @@
-# Caption 49 video Infinity Probiotics Plus
+# Caption 50 video
 
-Post 1 hingga 3 video sehari, ikut nombor. Setiap kali: tag produk, hidupkan pendedahan komersial, hidupkan label AI.
+Salin perenggan di bawah setiap nombor. Susunan post ada dalam `PLAN.md`.
 
-## 01. Dah makan suplemen?
-Fail: `01-lupa-makan.mp4`
+## 01-lupa-makan
 
-> Abang, dah makan suplemen? Alamak... lupa lagi! Tag kawan yang macam ni 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Laki korang pun macam ni? 😂 Tag dia.
 
-## 02. Laci penuh suplemen
-Fail: `02-laci-penuh.mp4`
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
-> Laci penuh suplemen, tapi satu pun tak pernah habis. Setuju tak?
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 03. Nenek tanya:
-Fail: `03-nenek-tanya.mp4`
+## 02-beli-tak-habis
 
-> Nenek tanya, cu, benda dalam botol ni apa? Simpan dulu, nanti lupa 📌
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Berapa botol tak habis kat rumah? Komen jujur 😂
 
-## 04. Lunch kat ofis
-Fail: `04-sayur-tepi.mp4`
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
-> Siapa sini, bila lunch, sayur mesti tolak ke tepi? Mengaku. Komen pengalaman korang 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 05. Packing nak travel
-Fail: `05-packing-travel.mp4`
+## 03-nenek-tanya
 
-> Bila packing nak travel, apa yang korang selalu tertinggal? Siapa baru tahu? 🙋
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Nenek korang pun suka tanya macam ni? 😂
 
-## 06. Malas nak bancuh
-Fail: `06-malas-bancuh.mp4`
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
-> Jujur la, siapa malas nak bancuh serbuk pagi-pagi? Korang pun sama? 😂
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 07. Pening nak pilih
-Fail: `07-pening-pilih.mp4`
+## 04-sayur-tepi
 
-> Pergi kedai nak beli suplemen, tengok rak... terus pening. Tag kawan yang macam ni 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Siapa selalu tolak sayur ke tepi? Mengaku 😂
 
-## 08. Satu botol
-Fail: `08-berapa-lama.mp4`
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
-> Soalan paling ramai lupa tanya. Satu botol, tahan berapa lama? Setuju tak?
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 09. Sebelum atau lepas?
-Fail: `09-sebelum-lepas.mp4`
+## 05-mamak-tengah-malam
 
-> Suplemen ni, makan sebelum makan ke, lepas makan? Simpan dulu, nanti lupa 📌
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Geng mamak 12 malam, lapor diri ✋
 
-## 10. Teka berapa jenis?
-Fail: `10-enam-kawan.mp4`
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
-> Cuba teka, dalam sebiji kapsul ni, ada berapa jenis bakteria? Komen pengalaman korang 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 11. Semua bakteria jahat?
-Fail: `11-bakteria-jahat.mp4`
+## 06-malas-bancuh
 
-> Ramai ingat, semua bakteria tu jahat. Sebenarnya tak. Siapa baru tahu? 🙋
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Shaker semalam dah basuh belum? 😅
 
-## 12. Inulin tu apa?
-Fail: `12-inulin-apa.mp4`
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
-> Inulin tu apa? Eh, bukan insulin tau. Lain! Korang pun sama? 😂
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 13. Kulit kapsul
-Fail: `13-kulit-kapsul.mp4`
-
-> Pernah terfikir tak, kulit kapsul tu dibuat dari apa? Tag kawan yang macam ni 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+## 07-ibu-makan-last
 
-## 14. Nak bagi mak suplemen?
-Fail: `14-hadiah-mak.mp4`
-
-> Nak hadiahkan mak suplemen? Kejap, tanya dia satu benda dulu. Setuju tak?
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Ibu, hari ni dah makan ke belum? 🤍
 
-## 15. Jangan borong dulu
-Fail: `15-beli-satu.mp4`
-
-> First time nak cuba? Jangan terus borong sepuluh botol. Simpan dulu, nanti lupa 📌
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
-## 16. Baca review dulu
-Fail: `16-baca-review.mp4`
-
-> Sebelum beli online, korang baca review tak? Ke tengok bintang je? Komen pengalaman korang 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 17. Mahal ke murah?
-Fail: `17-kos-sehari.mp4`
-
-> Nak tahu suplemen tu mahal ke murah? Jangan tengok harga botol. Siapa baru tahu? 🙋
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+## 08-kopi-lawan-suplemen
 
-## 18. Kawan minta link
-Fail: `18-member-tanya.mp4`
-
-> Kawan aku tanya, mana link? Kejap, aku letak kat sini. Korang pun sama? 😂
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Kopi laju, suplemen fikir 3 malam 😂 Cuba kira.
 
-## 19. Pagi kelam-kabut
-Fail: `19-pagi-kelam.mp4`
-
-> Alarm dah lima kali bunyi, baru nak bangun. Siapa macam ni? Tag kawan yang macam ni 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
-## 20. Dinner dah settle
-Fail: `20-lepas-dinner.mp4`
-
-> Dinner dah settle, pinggan dah angkat. Eh, ada satu benda lagi. Setuju tak?
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 21. Ganti sayur?
-Fail: `21-bukan-ganti-sayur.mp4`
-
-> Dah makan suplemen, tak payah makan sayur? Eh, mana boleh! Simpan dulu, nanti lupa 📌
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+## 09-sebelum-lepas
 
-## 22. Kalau tengah puasa?
-Fail: `22-waktu-puasa.mp4`
-
-> Kalau tengah puasa, suplemen ni nak makan bila? Komen pengalaman korang 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Sebelum ke lepas makan? Simpan video ni 📌
 
-## 23. Ada anak kecil?
-Fail: `23-jauh-dari-anak.mp4`
-
-> Rumah ada anak kecil? Suplemen jangan letak merata-rata. Siapa baru tahu? 🙋
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
-## 24. Mengandung?
-Fail: `24-ibu-mengandung.mp4`
-
-> Kalau tengah mengandung atau menyusu, jangan tekan beli dulu. Korang pun sama? 😂
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 25. Selalu lupa?
-Fail: `25-reminder-fon.mp4`
-
-> Lupa makan suplemen? Fon kat tangan tu, guna la. Tag kawan yang macam ni 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+## 10-95-peratus
 
-## 26. Jangan beli dulu!
-Fail: `26-cek-mal.mp4`
-
-> Jangan beli suplemen lagi, selagi tak cek nombor ni. Setuju tak?
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+95.1% orang dewasa Malaysia tak cukup buah dan sayur (NHMS 2023). Korang termasuk tak?
 
-## 27. Parcel dah sampai!
-Fail: `27-parcel-sampai.mp4`
-
-> Yeay, parcel sampai! Eh kejap, jangan terus makan. Simpan dulu, nanti lupa 📌
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
-## 28. Buka penutup
-Fail: `28-cek-seal.mp4`
-
-> Bila buka penutup botol, benda pertama kena tengok apa? Komen pengalaman korang 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 29. Sebelum bayar
-Fail: `29-nama-kedai.mp4`
-
-> Sebelum tekan bayar, korang tengok tak nama kedai dia? Siapa baru tahu? 🙋
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+## 11-jangan-beli-kalau
 
-## 30. Gaji dah masuk!
-Fail: `30-gaji-masuk.mp4`
-
-> Gaji dah masuk! Lima minit lepas tu... habis. Korang pun sama? 😂
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Jangan beli ni kalau korang harap magik ❌
 
-## 31. Siapa makan kapsul aku?
-Fail: `31-siapa-makan.mp4`
-
-> Eh! Siapa makan kapsul aku? Semalam banyak lagi! Tag kawan yang macam ni 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
-## 32. Duduk rumah sewa
-Fail: `32-housemate.mp4`
-
-> Duduk rumah sewa ni, barang memang suka hilang sendiri. Setuju tak?
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 33. Atuk kata:
-Fail: `33-atuk-ulam.mp4`
-
-> Atuk aku kata, dulu takde suplemen. Ulam je hari-hari. Simpan dulu, nanti lupa 📌
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+## 12-inulin-apa
 
-## 34. Gym bro
-Fail: `34-gym-bro.mp4`
-
-> Gym bro, protein cukup dah. Tapi sayur, bila kali terakhir makan? Komen pengalaman korang 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Inulin, bukan insulin tau! 😅
 
-## 35. Hujung bulan hostel
-Fail: `35-budak-hostel.mp4`
-
-> Hujung bulan kat hostel. Menu malam ni... maggi lagi. Siapa baru tahu? 🙋
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
-## 36. WFH hari ni
-Fail: `36-wfh-snek.mp4`
-
-> Bila kerja dari rumah, meja ke dapur... tiga langkah je. Korang pun sama? 😂
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 37. Hidup atas jalan
-Fail: `37-atas-jalan.mp4`
-
-> Yang kerja atas jalan ni, waktu makan memang tak tentu. Tag kawan yang macam ni 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
-
-## 38. Pergi kenduri
-Fail: `38-pergi-kenduri.mp4`
-
-> Pergi kenduri, nasi satu gunung. Lepas tu tambah lagi. Setuju tak?
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
-
-## 39. Buffet RM50
-Fail: `39-buffet.mp4`
-
-> Bayar buffet lima puluh ringgit, mesti nak balik modal kan? Simpan dulu, nanti lupa 📌
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
-
-## 40. Kopi ke-3 hari ni
-Fail: `40-geng-kopi.mp4`
-
-> Kopi dah masuk cawan ketiga. Air kosong? Belum lagi. Komen pengalaman korang 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
-
-## 41. 3 soalan
-Fail: `41-tiga-soalan.mp4`
-
-> Tiga soalan kena jawab, sebelum beli apa-apa suplemen. Siapa baru tahu? 🙋
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
-
-## 42. Betul atau salah?
-Fail: `42-kuiz-betul-salah.mp4`
-
-> Kuiz. Suplemen tu sama macam ubat. Betul ke salah? Korang pun sama? 😂
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
-
-## 43. Hai, aku kapsul
-Fail: `43-pov-kapsul.mp4`
-
-> Hai, aku kapsul. Duduk dalam botol kaca, gelap gelita. Tag kawan yang macam ni 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
-
-## 44. Geng 6 sekawan
-Fail: `44-shift-kerja.mp4`
-
-> Kenalkan, geng enam sekawan. Nama saintifik dia, susah nak sebut. Setuju tak?
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
-
-## 45. Cabaran 30 hari
-Fail: `45-cabaran-30.mp4`
-
-> Cabaran tiga puluh hari. Satu tabiat kecil je. Berani tak? Simpan dulu, nanti lupa 📌
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
-
-## 46. Baru nak jaga makan?
-Fail: `46-baru-nak-mula.mp4`
-
-> Baru nak mula jaga makan? Jangan ubah semua sekali gus. Komen pengalaman korang 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
-
-## 47. Abang aku skeptik
-Fail: `47-abang-skeptik.mp4`
-
-> Abang aku ni, semua benda dia tak percaya. Betul ke ni, katanya. Siapa baru tahu? 🙋
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
-
-## 48. 20 saat je
-Fail: `48-ringkas-20-saat.mp4`
-
-> Bagi aku dua puluh saat. Aku cerita semua, laju-laju. Korang pun sama? 😂
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
-
-## 49. Simpan dalam peti ais?
-Fail: `49-peti-ais.mp4`
-
-> Suplemen ni, kena simpan dalam peti ais ke, atas meja je? Tag kawan yang macam ni 👇
->
-> Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Ada penyakit, mengandung atau makan ubat? Tanya doktor dulu.
-> #infinityprobioticsplus #tiktokshopmalaysia #suplemen
+## 13-tak-suka-sayur
+
+Tag kawan yang kutip taugeh satu-satu 😂
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 14-serbuk-bergumpal
+
+Penat goncang, tumpah pulak 😩
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 15-beli-satu
+
+Jangan terus borong. Satu dulu.
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 16-takut-kena-tipu
+
+Jangan percaya aku. Cek sendiri 🔍
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 17-kos-sehari
+
+Mahal ke murah? Bahagi 30 dulu.
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 18-botol-atas-meja
+
+Nyaris dia minta sebiji 😂
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 19-pagi-kelam
+
+Alarm ke-5 baru bangun? Sama la kita 😅
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 20-me-time-ibu
+
+Anak dah tidur. Akhirnya, masa aku 🌙
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 21-nenek-tegur
+
+Nenek dah tegur tu. Dengar cakap 😂
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 22-scroll-1-pagi
+
+Scroll 1 pagi, sedar-sedar 5 barang dalam troli 😂
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 23-balik-kampung
+
+Balik kampung kali ni bawa apa? 🧳
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 24-suami-pilih-telur
+
+Tag suami yang pilih telur 😂
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 25-reminder-fon
+
+Set reminder sekarang, sebelum lupa 📌
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 26-baca-label-laju
+
+Simpan, buka balik masa beli suplemen 📌
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 27-parcel-sampai
+
+Jangan koyak lagi! Rakam dulu 📦
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 28-cek-seal
+
+Seal koyak? Jangan makan. Simpan 📌
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 29-mahal-la
+
+"Mahal la!" Dah banding ke belum?
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 30-gaji-masuk
+
+Gaji masuk, gaji keluar. Siapa relate? 😭
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 31-siapa-makan
+
+Siapa makan kapsul aku?! 😤
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 32-laci-ofis
+
+Tunjuk laci ofis korang 😂
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 33-atuk-ulam
+
+Atuk korang pun geng ulam? 🌿
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 34-gym-bro
+
+Gym bro, sayur bila? 😂 Tag dia.
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 35-budak-hostel
+
+Hujung bulan kat hostel, menu apa? 😭
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 36-tak-tahu-nak-mula
+
+Tak payah buat semua. Satu dulu 🌱
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 37-atas-jalan
+
+Geng atas jalan, lapor diri 🚗
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 38-musim-kenduri
+
+Berapa kenduri minggu ni? 😂
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 39-buffet
+
+Buffet mesti balik modal kan? 😂
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 40-azam-tahun-baru
+
+Azam korang tahun ni apa? Komen 👇
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 41-3-benda-kena-tahu
+
+Nombor 3 paling penting. Tengok sampai habis.
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 42-kuiz-betul-salah
+
+Betul ke salah? Jawab sebelum tengok 👇
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 43-pov-kapsul
+
+Kesian dia, 3 bulan dalam laci 😭
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 44-sedia-ramadan
+
+Ramadan nak dekat. Rutin dah plan? 🌙
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 45-cabaran-30
+
+30 hari. Satu tabiat. Berani? 💪
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 46-troli-penuh
+
+Troli penuh, gaji belum masuk 😭 Siapa sama?
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 47-abang-skeptik
+
+Tag abang korang yang semua benda tak percaya 😂
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 48-20-saat
+
+20 saat, semua ada. Go! ⏱️
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 49-5-soalan
+
+Ada soalan keenam? Komen 👇
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
+
+## 50-red-flag-sayur
+
+Red flag ke green flag? 👇
+
+Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
+
+#infinityprobioticsplus #tiktokshopmalaysia #racuntiktok

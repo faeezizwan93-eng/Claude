@@ -115,6 +115,8 @@ kopi:()=>pa('M-80-50H60V50Q60 90 20 90H-40Q-80 90-80 50Z','#fff')+ln('M60-25Q110
 maggi:()=>pa('M-110-10H110Q100 100 0 105Q-100 100-110-10Z',C.coral)+el(0,-10,110,34,'#F7D774')+ln('M-80-12q20-18 40 0t40 0t40 0t40 0','#D79E18',7)+ln('M40-120L10 0M70-118L36 0','#8A5330',10),
 laptop:()=>rc(-120,-100,240,160,14,C.ink)+rc(-104,-86,208,132,6,'#CFE9FA')+rc(-150,60,300,24,12,'#9AA4B2')+ln('M-70-40h90M-70-10h130M-70 20h60','#3E8EDE',10),
 dumb:()=>rc(-110,-14,220,28,8,'#8792A2')+[-120,84].map(x=>rc(x,-70,40,140,12,C.ink)).join('')+[-150,120].map(x=>rc(x,-46,30,92,10,'#4B5568')).join(''),
+cas:()=>g(0,0,.5,0,phone(rc(-90,-110,180,300,30,'#fff',`stroke="${C.ink}" stroke-width="16"`)+rc(-40,-146,80,36,10,C.ink)+rc(-70,30,140,140,16,C.leaf))),
+rakam:()=>g(0,0,.5,0,phone(PR.parcel()+el(-110,-235,18,18,RED)+tx('REC',-30,-218,48,RED)+el(0,220,46,46,RED,'stroke="#E9EDF2" stroke-width="14"'))),
 alarm:()=>el(-62,-88,34,28,C.coral)+el(62,-88,34,28,C.coral)+clock(99),
 label:()=>rc(-120,-140,240,280,18,'#fff')+rc(-120,-140,240,46,18,'#1D9AA6')+ln('M-90-60h120M-90-25h150M-90 10h100M-90 45h140M-90 80h80','#C3CCD6',12),
 seal:()=>el(0,20,130,110,'#8A4B14')+el(0,-20,130,80,'#F4F4F2')+tx('SEAL',0,-4,50,'#9AA4B2'),
@@ -150,7 +152,7 @@ function draw(v,t,s,e,ins){let r='',n=0;const at=k=>ins?s-9:s+.35+k;
   else if(k=='mikir'){const pr=PR[a]||PR.q;r+=pop(t,at(.3),p[0]-130,p[1]+190,el(0,0,20,20,'#fff'))+pop(t,at(.4),p[0]-80,p[1]+150,el(0,0,32,32,'#fff'))+pop(t,at(.5),p[0],p[1],el(0,0,210,150,'#fff')+g(0,0,.95,0,pr()))}
   else if(k=='bottle'){const S=p[2]||1.35;r+=pop(t,at(0),p[0],p[1]||1420,g(0,0,S,Math.sin(t*2.2)*2,bottle()),0,.6)}
   else if(k=='kotak'){const S=p[2]||1.4;r+=pop(t,at(.25),p[0],p[1]||1420,g(0,0,S,0,box()),0,.5)}
-  else if(k=='list')a.split('|').forEach((x,i)=>r+=pop(t,s+.6+i*(e-s-1.4)/3.2,540,(p[1]||680)+30+i*185,rc(-430,-70,860,140,42,C.cream)+g(-350,0,1.1,0,/^!/.test(x)?cross():tick())+tx(x.replace('!',''),-280,20,fit(x,640,58),C.ink,800,'start')));
+  else if(k=='list')a.split('|').forEach((x,i)=>r+=pop(t,s+.6+i*(e-s-1.4)/3.2,540,(p[1]||680)+30+i*185,rc(-430,-70,860,140,42,C.cream)+g(-350,0,1.1,0,/^!/.test(x)?cross():/^#/.test(x)?el(0,0,44,44,C.coral)+tx(i+1,0,20,56,'#fff'):tick())+tx(x.replace(/^[!#]/,''),-280,20,fit(x.replace(/^[!#]/,''),640,58),C.ink,800,'start')));
   else if(k=='vs'){const[A,la,B,lb]=a.split('|');r+=pop(t,at(0),285,860,rc(-225,-270,450,560,44,'#FFD9CF')+g(0,-40,1.45,0,PR[A]())+tf(la,0,215,400,54,C.ink)+(p[0]?'':g(170,-220,1,0,cross(48))),-2)+pop(t,at((e-s)*.42),795,860,rc(-225,-270,450,560,44,'#D5F5E2')+g(0,-40,1.45,0,PR[B]())+tf(lb,0,215,400,54,C.ink)+(p[0]?'':g(170,-220,1,0,tick(48))),2)}
   else if(k=='grid'){const N=30,pr=cl((u-.5)/(e-s-1.6))*N;r+=rc(130,580,820,790,50,'#CDEBEA')+Array.from({length:N},(_,i)=>{const x=205+(i%6)*134,y=655+(i/6|0)*158;return i<pr?g(x,y,.68*back(cl(pr-i)),-35,caps('#E9A24A')):el(x,y,15,15,'#A9D6D6')}).join('')}
   else if(k=='bugs')['#7C5CBF','#2F9E6E','#3E8EDE','#F2784B','#1D9AA6','#D65C8F'].forEach((c,i)=>r+=pop(t,at(i*.22),240+(i%3)*300,740+(i/3|0)*270+Math.sin(t*2+i)*14,g(0,0,1.35,0,bug(c,t,i*1.2))+(p[0]?tx(i+1,0,-78,64,C.ink):'')));
