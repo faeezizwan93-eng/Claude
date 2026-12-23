@@ -6,7 +6,7 @@ V={'5':(28.5,'a5.wav','video-cara-semak-mal',[(.1,"[curious] Ada nombor MAL, tap
 def rd(f):
     w=wave.open(f);return np.frombuffer(w.readframes(w.getnframes()),'<i2').astype(float)/32768
 def go(k):
-    dur,mus,name,segs=V[k];f=f'n/{k}.json';text='\n\n'.join(s for _,s in segs)
+    dur,mus,name,segs=V[k];segs=[(t,s.replace('biotik','byeotic')) for t,s in segs];f=f'n/{k}.json';text='\n\n'.join(s for _,s in segs)
     if not os.path.exists(f):
         c=subprocess.run(['curl','-s','-m','90','-o',f,'-w','%{http_code}','-X','POST','https://api.elevenlabs.io/v1/text-to-speech/3jxi1CZwNEucz07D3nOw/with-timestamps?output_format=mp3_44100_128','-H','content-type: application/json','-d',json.dumps({'text':text,'model_id':'eleven_v3','language_code':'ms','voice_settings':{'stability':0.5,'similarity_boost':0.75}})],capture_output=True,text=True).stdout
         if c!='200': e=open(f).read()[:300];os.remove(f);return k,c,e
