@@ -58,7 +58,7 @@ V(16,'takut-kena-tipu','w2',
  S('bilik',H,'Takut kena tipu?','Beli suplemen online',['w2@280 wow think','hp@770,860,1.8'],'Nak beli suplemen online, tapi takut kena tipu? Aku faham sangat.'),
  S('kedai','SEMAK','Cek 3 benda','Sebelum bayar',['list@0,640:Nombor MAL|Nama kedai|Hologram kotak'],'Cek tiga benda. Nombor MAL, nama kedai, dengan hologram kat kotak.'),
  P('w2','Jangan percaya aku','Cek sendiri','Infinity Probiotics Plus ni pun sama. Jangan percaya aku, cek sendiri.',3),
- S('ruang','SEMAK','Laman NPRA','Cari nombor MAL',['w2@280 happy r','cari@770,860,1.8'],'Buka laman N.P.R.A., taip nombor MAL kat kotak tu. Kejap je.'),
+ S('ruang','SEMAK','Nombor MAL','Semak dengan NPRA',['w2@280 happy r','cari@770,860,1.8'],'Nombor MAL ada kat kotak tu. Korang boleh semak sendiri dengan N.P.R.A.'),
  B('teal','w2','Tengok kedai dia','Baca review dulu','[cheerful] Kedai dia ada kat beg kuning. Baca review dulu, baru beli.'))
 V(18,'botol-atas-meja','w3',
  S('ofis',H,'Botol apa tu?','Atas meja kerja',['w3@270 happy hold','w1@810 wow r','say@800:Apa tu?'],'[curious] Eh, botol apa atas meja kau tu? Dari semalam aku nampak.'),
@@ -161,7 +161,7 @@ V(46,'troli-penuh','w1',
  S('biru','TIP','Susun ikut penting','Bil dulu tau',['list@0,640:#Bil dan sewa|#Barang dapur|#Baru yang lain'],'Susun dulu. Bil, barang dapur, lepas tu baru yang lain.'),
  P('w1','Yang ni kira sebulan','Infinity Probiotics Plus','Yang ni pulak, bajet dia bulanan. Infinity Probiotics Plus, sebotol sebulan.',3),
  S('hijau','TIP','Simpan dalam troli','Gaji masuk, decide',['w1@280 happy r','cal@770,860,1.8'],'Simpan je dulu dalam troli. Gaji masuk nanti, baru decide.'),
- B('coral','w1','Troli dulu, bayar nanti','Tekan beg kuning','[cheerful] Tekan beg kuning, masukkan troli. Free je simpan! [laughs]','happy up'))
+ B('coral','w1','Simpan dalam troli','Tekan beg kuning','[cheerful] Tekan beg kuning, simpan dalam troli. Beli bila dah ready!','happy up'))
 V(48,'20-saat','w2',
  S('kuning','LAJU','20 saat je','Semua kena tahu',['w2@280 happy up','clock@770,840,1.8'],'[excited] Dua puluh saat! Semua pasal produk ni. Sedia? Go!'),
  P('w2','30 kapsul','Infinity Probiotics Plus','Infinity Probiotics Plus. Suplemen makanan. Tiga puluh kapsul sebotol.',1),

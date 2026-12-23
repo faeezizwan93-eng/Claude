@@ -99,7 +99,7 @@ Selepas 7 video pertama, pilih 2 angle dengan **klik produk dan jualan** paling 
 | `42-kuiz-betul-salah` | Suka ilmu | Salah faham | Kuiz |
 | `45-cabaran-30` | Baru nak mula | Tak kekal | Cabaran |
 | `12-inulin-apa` | Suka ilmu | Tak kenal inulin | Rasa ingin tahu |
-| `35-budak-hostel` | Pelajar | Maggi hujung bulan | Identiti |
+| `35-budak-hostel` | Pelajar | Mi segera hujung bulan | Identiti |
 | `38-musim-kenduri` | Kaki makan | Makan lebih masa kenduri | Identiti |
 
 ## Set 7: Ramadan dan baki

@@ -10,6 +10,12 @@ def rd(f):
     w=wave.open(f);return np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768
 def wr(f,y):
     w=wave.open(f,'wb');w.setparams((1,2,sr,0,'NONE',''));w.writeframes((np.clip(y,-1,1)*32767).astype('<i2').tobytes());w.close()
+NF=json.load(open('rf/n.json'));KL=list(NF)
+def footage(i,sc):   # the real product in the product scene and in the closing scene, never the same clip twice in a video
+    p=next(k for k,s in enumerate(sc) if s['g']=='PRODUK' or 'Infinity' in s['say'])
+    a='kotak' if 'otak putih' in sc[p]['say'] else ['depan','kotak','isi','putar'][i%4]
+    b=[c for c in KL if c!=a][(i*3+i//4)%7]
+    return {p:[a,NF[a],(i*7)%20,1+.04*(i%4)],len(sc)-1:[b,NF[b],(i*11)%30,1+.05*(i%3)]}
 def voice(i):
     slug,sc=R[i-1];segs=[spell(s['say']) for s in sc];vid=MALE if LEAD[i][0] in 'ma' else FEMALE;text='\n\n'.join(segs);f=f'n/{i}.json'
     if not os.path.exists(f):
@@ -32,7 +38,7 @@ def voice(i):
                 cap.append(dict(a=g[0]['a']-.05,b=g[-1]['e']+.12,w=g));g=[]
         p+=len(s)+2
     for q,n in zip(cap,cap[1:]): q['b']=min(max(q['b'],n['a'] if n['a']-q['b']<.5 else q['b']),n['a'])
-    st.append(dur);json.dump(dict(id=i,slug=slug,sc=sc,st=st,cap=cap,dur=dur),open(f'n/{i}s.json','w'))
+    st.append(dur);json.dump(dict(id=i,slug=slug,sc=sc,st=st,cap=cap,dur=dur,rl=footage(i,sc)),open(f'n/{i}s.json','w'))
     h=open(f+'.h').read() if os.path.exists(f+'.h') else '';m=re.search(r'character-cost: *(\S+)',h,re.I)
     return i,slug,f'{dur:.1f}s',[float(round(b-a,1)) for a,b in zip(st,st[1:])],'cost',m and m[1]
 def build(i):
@@ -46,7 +52,7 @@ def build(i):
     d=f'fr{i}';shutil.rmtree(d,ignore_errors=True)
     subprocess.run(['node','rk.js',str(i),str(N),d],check=True)
     o=f"{OUT}{i:02d}-{J['slug']}.mp4"
-    subprocess.run(f'ffmpeg -v error -y -threads 2 -framerate 30 -i {d}/%04d.jpg -i n/{i}m.wav -vf "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p" -c:v libx264 -crf 20 -preset fast -colorspace bt709 -color_primaries bt709 -color_trc bt709 -af loudnorm=I=-15:TP=-1.5 -ar 44100 -c:a aac -b:a 160k -t {D} -movflags +faststart {o}',shell=True,check=True)
+    subprocess.run(f'ffmpeg -v error -y -threads 2 -framerate 30 -i {d}/%04d.jpg -i n/{i}m.wav -vf "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p" -c:v libx264 -crf 23 -preset fast -colorspace bt709 -color_primaries bt709 -color_trc bt709 -af loudnorm=I=-15:TP=-1.5 -ar 44100 -c:a aac -b:a 160k -t {D} -movflags +faststart {o}',shell=True,check=True)
     shutil.rmtree(d);return i,J['slug'],N,f'{os.path.getsize(o)/1e6:.1f}MB'
 if __name__=='__main__':
     ids=[int(x) for x in sys.argv[2].split(',')] if ',' in sys.argv[2] or '-' not in sys.argv[2] else list(range(int(sys.argv[2].split('-')[0]),int(sys.argv[2].split('-')[1])+1))

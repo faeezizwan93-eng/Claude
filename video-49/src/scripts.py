@@ -104,7 +104,7 @@ V('atuk-ulam','atuk',('taman',H,'Atuk kata:','Dulu makan ulam je',['atuk@270 hap
  ('taman','INGAT','Betul tu, tuk','Makanan tetap utama',['atuk@270 happy hold','m2@810 happy up','veg@540,1130,1'],'Betul la tu. Makanan sebenar tetap nombor satu. Ni tambahan.'),4,2,2)
 V('gym-bro','m2',('teal',H,'Gym bro','Protein je hari-hari',['m2@280 happy up','dumb@770,860,1.6'],'Gym bro, protein cukup dah. Tapi sayur, bila kali terakhir makan?'),
  ('dapur','INGAT','Jangan lupa serat','Sayur, buah, bijirin',['veg@300,820,1.4','banana@780,740,1.7','oat@780,1080,1.6'],'Sayur, buah, bijirin. Tu pun kena masuk dalam pinggan.'),4,2,0)
-V('budak-hostel','m1',('bilik',H,'Hujung bulan hostel','Maggi lagi',['m1@280 sad hold','maggi@770,900,1.7'],'[sighs] Hujung bulan kat hostel. Menu malam ni... maggi lagi.'),
+V('budak-hostel','m1',('bilik',H,'Hujung bulan hostel','Mi segera lagi',['m1@280 sad hold','maggi@770,900,1.7'],'[sighs] Hujung bulan kat hostel. Menu malam ni... mi segera lagi.'),
  ('bilik','TIP','Tambah telur, sayur','Murah je pun',['m1@280 happy r','maggi@770,960,1.5','leaf@700,680,1','leaf@850,680,1'],'Tambah telur, campak sayur sikit. Murah, tapi lagi elok.'),1,6,3)
 V('wfh-snek','w1',('ofis',H,'WFH hari ni','Dapur dekat sangat',['w1@280 happy hold','laptop@800,1070,1.5'],'Bila kerja dari rumah, meja ke dapur... tiga langkah je.'),
  ('dapur','TIP','Letak air atas meja','Bukan keropok',['vs@0:maggi|Snek je|glass|Air kosong'],'Cuba letak air kosong atas meja. Bukan keropok sebalang.'),0,7,1)

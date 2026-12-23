@@ -38,7 +38,7 @@ M={
 32:('Orang ofis','Ngemil pukul 4','Mengaku je','Tunjuk laci ofis korang 😂'),
 33:('Keluarga','Dulu lawan sekarang','Lawak atuk','Atuk korang pun geng ulam? 🌿'),
 34:('Gym','Protein je, takde serat','Identiti','Gym bro, sayur bila? 😂 Tag dia.'),
-35:('Pelajar','Maggi hujung bulan','Identiti','Hujung bulan kat hostel, menu apa? 😭'),
+35:('Pelajar','Mi segera hujung bulan','Identiti','Hujung bulan kat hostel, menu apa? 😭'),
 36:('Baru nak mula','Tak tahu nak mula mana','Langkah kecil','Tak payah buat semua. Satu dulu 🌱'),
 37:('Kerja atas jalan','Makan tak tentu masa','Identiti','Geng atas jalan, lapor diri 🚗'),
 38:('Kaki makan','Makan lebih masa kenduri','Identiti','Berapa kenduri minggu ni? 😂'),

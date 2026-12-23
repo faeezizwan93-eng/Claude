@@ -122,7 +122,7 @@ label:()=>rc(-120,-140,240,280,18,'#fff')+rc(-120,-140,240,46,18,'#1D9AA6')+ln('
 seal:()=>el(0,20,130,110,'#8A4B14')+el(0,-20,130,80,'#F4F4F2')+tx('SEAL',0,-4,50,'#9AA4B2'),
 rak:()=>rc(-170,-150,340,310,14,'#A9683E')+[0,1].map(r=>rc(-150,-130+r*145,300,125,8,'#8A5330')+[0,1,2,3].map(i=>rc(-132+i*70,-100+r*145,50,92,10,['#fff','#3E8EDE','#F2784B','#2F9E6E','#FFC93C','#7C5CBF','#fff','#F3B0C4'][i+r*4])).join('')).join(''),
 car:()=>g(0,20,.55,0,el(0,130,330,26,'#0002')+pa('M-310 90V10Q-300-30-240-35L-150-140Q-135-160-105-160H95Q125-160 145-138L225-35Q300-28 310 20V90Z','#2F9E6E')+pa('M-200-35L-125-125H-15V-35Z','#CFE9FA')+pa('M15-35V-125H95Q108-125 120-110L180-35Z','#CFE9FA')+[-180,180].map(x=>el(x,95,62,62,C.ink)+el(x,95,28,28,'#DDE3EA')).join('')),
-steto:()=>rc(-110,-110,220,220,40,'#fff')+rc(-26,-76,52,152,12,RED)+rc(-76,-26,152,52,12,RED),
+steto:()=>rc(-110,-120,220,250,28,'#fff')+rc(-50,-146,100,46,14,C.ink)+ln('M-70-60h140M-70-20h140M-70 20h90','#C3CCD6',14)+el(48,72,34,34,BLU)+ln('M34 72l10 12l20-24','#fff',9),
 kira:()=>rc(-100,-140,200,280,24,C.ink)+rc(-78,-118,156,62,10,'#BFE8D2')+tx('÷ 30',0,-70,50,C.ink)+Array.from({length:9},(_,i)=>rc(-76+(i%3)*54,-34+(i/3|0)*54,42,42,10,i==8?C.yel:'#fff')).join(''),
 gift:()=>rc(-110,-50,220,170,14,C.coral)+rc(-125,-80,250,50,12,'#D3573C')+rc(-20,-80,40,200,0,C.yel)+pa('M0-80Q-90-170-80-90ZM0-80Q90-170 80-90Z',C.yel),
 star:()=>g(0,0,1,0,[-110,-55,0,55,110].map((x,i)=>g(x,0,.34,0,pa('M0-90L26-30L90-26L40 16L56 80L0 44L-56 80L-40 16L-90-26L-26-30Z',C.yel,'stroke="#D79E18" stroke-width="8"'))).join('')),
@@ -164,7 +164,9 @@ function draw(v,t,s,e,ins){let r='',n=0;const at=k=>ins?s-9:s+.35+k;
 function titleCard(sc,i,n,t,s,ins){const p=ins?1:back(P(t,s+.12,.4));return g(540,300,Math.max(.001,p),0,rc(-450,-100,900,212,34,'#0002')+rc(-450,-108,900,212,34,'#fff')+rc(-190,-142,380,62,31,C.yel)+tf(sc.g,0,-98,340,38,C.ink)+tf(sc.t,0,0,830,82,C.ink)+tf(sc.s,0,68,830,50,'#D9432B'))+Array.from({length:n},(_,k)=>el(900-(n-1-k)*34,130,k==i?12:8,k==i?12:8,k==i?C.yel:'#ffffffaa')).join('')}
 function caption(t){const q=SP.cap.find(c=>t>=c.a&&t<c.b);if(!q)return'';const z=56,w=q.w.map(x=>mw(x.t,z)),sp=15,tot=w.reduce((a,b)=>a+b)+sp*(w.length-1),k=Math.min(1,900/tot);let x=-tot/2,r=rc(-tot/2-36,-50,tot+72,96,48,'#1B1436ee');q.w.forEach((o,i)=>{r+=tx(o.t,x+w[i]/2,17,z,t>=o.a-.03&&t<(q.w[i+1]?q.w[i+1].a-.03:q.b)?C.yel:'#fff');x+=w[i]+sp});return g(540,1455,k,0,r)}
 let SP;const setSpec=s=>{SP=s};
-function scene(i,t){const sc=SP.sc[i],s=SP.st[i],e=SP.st[i+1];return BG[sc.b](t)+draw(sc.v,t,s,e,i==0)+titleCard(sc,i,SP.sc.length,t,s,i==0)}
+// real product footage: rl[scene]=[clip, frames, first frame, zoom]; plays forward then back so it never runs out
+const real=(q,u)=>{const[c,n,o,z]=q,m=2*n-2;let k=(o+Math.max(0,Math.round(u*30)))%m;if(k>=n)k=m-k;return `<image href="rf/${c}/${String(k+1).padStart(4,'0')}.jpg" x="${W/2-W*z/2}" y="${H/2-H*z/2}" width="${W*z}" height="${H*z}" preserveAspectRatio="xMidYMid slice"/>`};
+function scene(i,t){const sc=SP.sc[i],s=SP.st[i],e=SP.st[i+1];if(SP.rl&&SP.rl[i])return real(SP.rl[i],t-s)+(i==SP.sc.length-1?draw(['beg@850,1160,1.1'],t,s,e,false):'')+titleCard(sc,i,SP.sc.length,t,s,i==0);return BG[sc.b](t)+draw(sc.v,t,s,e,i==0)+titleCard(sc,i,SP.sc.length,t,s,i==0)}
 function render(t){let i=SP.sc.length-1;while(SP.st[i]>t)i--;const p=P(t,SP.st[i],.34);let r;
  if(i&&p<1){const d=io(p)*W;r=`<g transform="translate(${-d} 0)">${scene(i-1,t)}</g><g transform="translate(${W-d} 0)"><svg width="${W}" height="${H}">${scene(i,t)}</svg></g>`}else r=scene(i,t);
  document.getElementById('v').innerHTML=r+caption(t)}
