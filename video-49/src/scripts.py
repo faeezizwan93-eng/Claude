@@ -138,6 +138,8 @@ from racun import N
 for i in sorted(N):   # sales rewrites replace the older script with the same number; 50 is new
     if i>len(R): R.append(None)
     R[i-1]=(N[i][0],N[i][2]);LEAD[i]=N[i][1]
+from laki import laki
+for i in range(1,51): sl,LEAD[i],v=laki(i,R[i-1][0],LEAD[i],R[i-1][1]);R[i-1]=(sl,v)
 assert len(R)==50 and len({r[0] for r in R})==50,len(R)
 if __name__=='__main__':
     import json

@@ -4,7 +4,7 @@ Salin perenggan di bawah setiap nombor. Susunan post ada dalam `PLAN.md`.
 
 ## 01-lupa-makan
 
-Laki korang pun macam ni? 😂 Tag dia.
+Siapa selalu kena tegur macam ni? 😂
 
 Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
@@ -18,9 +18,9 @@ Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyus
 
 #infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 03-nenek-tanya
+## 03-atuk-tanya
 
-Nenek korang pun suka tanya macam ni? 😂
+Atuk korang pun suka tanya macam ni? 😂
 
 Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
@@ -50,9 +50,9 @@ Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyus
 
 #infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 07-ibu-makan-last
+## 07-isteri-makan-last
 
-Ibu, hari ni dah makan ke belum? 🤍
+Para suami, isteri dah makan ke belum? 🤍
 
 Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
@@ -154,17 +154,17 @@ Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyus
 
 #infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 20-me-time-ibu
+## 20-me-time-ayah
 
-Anak dah tidur. Akhirnya, masa aku 🌙
+Anak dah tidur. Akhirnya, masa ayah pulak 🌙
 
 Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
 #infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 21-nenek-tegur
+## 21-atuk-tegur
 
-Nenek dah tegur tu. Dengar cakap 😂
+Atuk dah tegur tu. Dengar cakap 😂
 
 Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 
@@ -186,9 +186,9 @@ Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyus
 
 #infinityprobioticsplus #tiktokshopmalaysia #racuntiktok
 
-## 24-suami-pilih-telur
+## 24-pilih-telur
 
-Tag suami yang pilih telur 😂
+Siapa pun buat macam ni? Tag isteri 😂
 
 Detail dan harga kat beg kuning 👇 Suplemen makanan, bukan ubat. Hamil, menyusu, ada penyakit atau makan ubat? Tanya doktor dulu.
 

@@ -79,6 +79,7 @@ const fit=(s,mx,z)=>{const w=mw(s,z);return w>mx?z*mx/w:z};
 const tf=(s,x,y,mx,z,f,w)=>tx(s,x,y,fit(s,mx,z),f,w);
 const CH={w1:{h:'#1E8C93',hd:'#156E74',top:'#F3C9B8',td:'#DFA893',low:'#2F5C97'},w2:{h:'#8E3B63',hd:'#6F2A4C',top:'#5FA8A0',td:'#478780',low:'#6F2A4C'},w3:{h:'#E8B23A',hd:'#C08D20',top:'#7C5CBF',td:'#614699',low:'#3B2C66'},
 nek:{h:'#C9B6DD',hd:'#A78FC2',top:'#B65C7A',td:'#96465F',low:'#5B3A50',g:1,old:1},m1:{m:1,hair:'#2A1E1A',top:'#F2784B',td:'#D35F35',low:'#33406E'},m2:{m:1,hair:'#2A1E1A',top:'#3E8EDE',td:'#2C70B8',low:'#3A3A4A',g:1},atuk:{m:1,hair:'#C9C9CF',kop:1,top:'#9A6B43',td:'#7D5432',low:'#3F3A36',g:1,old:1}};
+Object.assign(CH,{m3:{m:1,hair:'#2A1E1A',top:'#1E9C8E',td:'#157A6F',low:'#4A3B2E',bd:1},m4:{m:1,hair:'#2A1E1A',top:'#7C5CBF',td:'#614699',low:'#2F3A4F',cap:'#F2B91E'}});
 const PO={rest:[[-150,300,-110,410],[150,300,110,410]],hold:[[-170,300,-60,360],[170,300,60,360]],wave:[[-150,300,-110,410],[230,250,215,90]],up:[[-230,250,-215,90],[230,250,215,90]],r:[[-150,300,-110,410],[220,290,270,200]],l:[[-220,290,-270,200],[150,300,110,410]],think:[[-170,300,-40,330],[185,330,62,225]],hip:[[-250,280,-125,360],[250,280,125,360]],shrug:[[-210,330,-250,220],[210,330,250,220]]};
 function person(k,t,mood,pose,ph=0){const c=CH[k],q=PO[pose]||PO.rest;t+=ph;const L=q[0].slice(),R=q[1].slice(),sw=Math.sin(t*5)*14;
  if(pose=='wave'||pose=='up'){R[2]+=sw*1.4;if(pose=='up')L[2]-=sw*1.4}else if(pose=='r')R[3]+=sw*.6;else if(pose=='l')L[3]+=sw*.6;else if(pose=='shrug'){L[3]+=sw*.5;R[3]+=sw*.5}
@@ -90,6 +91,8 @@ function person(k,t,mood,pose,ph=0){const c=CH[k],q=PO[pose]||PO.rest;t+=ph;cons
  if(c.m){f=el(-92,14,20,26,C.skinD)+el(92,14,20,26,C.skinD)+pa('M-90-20C-90-110 90-110 90-20C96 70 60 118 0 118C-60 118-96 70-90-20Z',C.skin);
   f+=c.kop?pa('M-94-34L-84-122Q0-140 84-122L94-34Q0-58-94-34Z','#2B2B33')+rc(-98,-34,16,40,8,c.hair)+rc(82,-34,16,40,8,c.hair):pa('M-98-8C-112-130 112-140 98-8Q86-50 48-62Q-20-40-70-60Q-90-40-98-8Z',c.hair)}
  else f=pa('M-128 10C-135-150 135-150 128 10C130 90 160 150 128 205Q60 262 0 268Q-60 262-128 205C-160 150-130 90-128 10Z',c.h)+pa('M-95 105Q0 190 100 100Q80 200-40 245Q-10 180-95 105Z',c.hd)+el(0,8,87,96,c.hd)+el(0,12,80,88,C.skin);
+ if(c.cap)f+=pa('M-96-26C-100-130 100-130 96-26Q0-54-96-26Z',c.cap)+pa('M-20-44Q90-56 142-14Q70-34-20-28Z','#D79E18');
+ if(c.bd)f+=pa('M-88 20Q-84 112 0 120Q84 112 88 20Q74 84 40 88Q0 36-40 88Q-74 84-88 20Z',C.ink,'opacity=".85"');
  const bl=(t%2.9)>2.78;f+=bl?ln('M-46 2h28M18 2h28',C.ink,7):el(-32,2,10,13,C.ink)+el(32,2,10,13,C.ink)+el(-29,-2,3.5,4,'#fff')+el(35,-2,3.5,4,'#fff');
  if(c.g)f+=[-33,33].map(x=>`<circle cx="${x}" cy="3" r="27" fill="#ffffff22" stroke="${C.ink}" stroke-width="6"/>`).join('')+ln('M-6 0h12',C.ink,6);
  f+=el(-52,38,15,9,'#F26B4E55')+el(52,38,15,9,'#F26B4E55')+ln('M-4 20q5 8 9 0',C.skinD,5);

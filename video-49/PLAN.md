@@ -47,8 +47,8 @@ Selepas 7 video pertama, pilih 2 angle dengan **klik produk dan jualan** paling 
 | Video | Audience | Pain point | Angle |
 |---|---|---|---|
 | `10-95-peratus` | Umum | Tak cukup sayur | Fakta mengejut |
-| `24-suami-pilih-telur` | Suami isteri | Suami tak makan sayur | Lawak rumah tangga |
-| `07-ibu-makan-last` | Ibu | Diri sendiri last | Emosi |
+| `24-pilih-telur` | Suami isteri | Elak makan sayur | Lawak rumah tangga |
+| `07-isteri-makan-last` | Suami | Isteri makan last | Emosi |
 | `14-serbuk-bergumpal` | Orang sibuk pagi | Serbuk bergumpal | Masalah lawan senang |
 | `46-troli-penuh` | Kaki shopping | Gaji belum masuk | Simpan dalam troli |
 | `40-azam-tahun-baru` | Azam tahun baru | Azam tak kekal | Bermusim |
@@ -58,7 +58,7 @@ Selepas 7 video pertama, pilih 2 angle dengan **klik produk dan jualan** paling 
 
 | Video | Audience | Pain point | Angle |
 |---|---|---|---|
-| `21-nenek-tegur` | Anak muda | Makan ikut suka | Lawak nenek |
+| `21-atuk-tegur` | Anak muda | Makan ikut suka | Lawak atuk |
 | `05-mamak-tengah-malam` | Kaki lepak | Makan lewat, takde sayur | Identiti |
 | `41-3-benda-kena-tahu` | Umum | Tak kenal produk | Senarai |
 | `17-kos-sehari` | Rasa mahal | Harga | Kira kos sehari |
@@ -73,7 +73,7 @@ Selepas 7 video pertama, pilih 2 angle dengan **klik produk dan jualan** paling 
 | `50-red-flag-sayur` | Anak muda | Tak suka sayur | Lawak dating |
 | `13-tak-suka-sayur` | Tak suka sayur | Kutip sayur | Identiti |
 | `47-abang-skeptik` | Skeptik | Tak percaya iklan | Jawab alasan |
-| `20-me-time-ibu` | Ibu | Takde masa sendiri | Emosi |
+| `20-me-time-ayah` | Ayah | Takde masa sendiri | Emosi |
 | `06-malas-bancuh` | Orang sibuk pagi | Malas bancuh | Masalah lawan senang |
 | `49-5-soalan` | Umum | Banyak soalan | Soal jawab |
 | `30-gaji-masuk` | Orang gaji | Bajet | Identiti |
@@ -86,7 +86,7 @@ Selepas 7 video pertama, pilih 2 angle dengan **klik produk dan jualan** paling 
 | `18-botol-atas-meja` | Orang ofis | Asyik lupa | Cerita kawan |
 | `27-parcel-sampai` | Kaki shopping | Barang rosak | Unboxing |
 | `15-beli-satu` | Kali pertama | Takut membazir | Kurangkan risiko |
-| `03-nenek-tanya` | Keluarga | Tak faham produk | Lawak nenek |
+| `03-atuk-tanya` | Keluarga | Tak faham produk | Lawak atuk |
 | `34-gym-bro` | Gym | Protein je, takde serat | Identiti |
 | `23-balik-kampung` | Kaki travel | Rutin hilang | Mudah dibawa |
 
