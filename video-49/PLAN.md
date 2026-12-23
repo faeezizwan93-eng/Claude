@@ -17,6 +17,10 @@
 - Pin satu komen: "Harga hari ni kat beg kuning. Ada soalan? Tanya sini."
 - Balas setiap soalan dalam komen. Soalan yang kerap berulang jadi video seterusnya.
 
+## Komen untuk dipin pada video 8, 17 dan 29
+
+> Kira-kira RM2.20 sehari je kalau harga RM66 sebotol. Harga boleh berubah, tengok yang terkini kat beg kuning.
+
 ## Cara baca keputusan
 
 Banding antara video sendiri.
