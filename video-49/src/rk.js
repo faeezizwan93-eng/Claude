@@ -1,0 +1,5 @@
+const {chromium}=require('playwright'),fs=require('fs'),http=require('http');
+(async()=>{const[,,id,N,dir]=process.argv,port=8500+ +id;const srv=http.createServer((q,s)=>{const f='.'+q.url;if(!fs.existsSync(f)){s.statusCode=404;return s.end()}s.setHeader('content-type',f.endsWith('html')?'text/html':f.endsWith('js')?'text/javascript':'font/woff2');s.end(fs.readFileSync(f))}).listen(port,'127.0.0.1');
+fs.mkdirSync(dir,{recursive:true});const spec=JSON.parse(fs.readFileSync(`n/${id}s.json`));const b=await chromium.launch();let bad=0;
+await Promise.all([0,1,2].map(async k=>{const p=await b.newPage({viewport:{width:1080,height:1920}});await p.goto(`http://127.0.0.1:${port}/i.html`);await p.evaluate(()=>Promise.all(['600 40px "Baloo 2"','800 40px "Baloo 2"'].map(f=>document.fonts.load(f))));await p.evaluate(s=>setSpec(s),spec);
+for(let i=k;i<+N;i+=3){await p.evaluate(t=>render(t),i/30);await p.screenshot({path:`${dir}/${String(i).padStart(4,'0')}.jpg`,type:'jpeg',quality:92})}}));await b.close();srv.close()})().catch(e=>{console.error(e.message);process.exit(1)})
