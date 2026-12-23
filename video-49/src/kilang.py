@@ -1,6 +1,9 @@
 import json,subprocess,os,base64,wave,re,sys,shutil,concurrent.futures as cf
 import numpy as np
-from scripts import R
+from scripts import R,LEAD
+MALE,FEMALE='3jxi1CZwNEucz07D3nOw','cgSgspJ2msm6clMCkdW9'
+spell=lambda t:t.replace('suplemen','supplement').replace('Suplemen','Supplement')   # said this way, shown as 'suplemen'
+show=lambda t:t.replace('supplement','suplemen').replace('Supplement','Suplemen')
 sr=44100;OUT='/home/user/Claude/video-49/'
 os.makedirs('n',exist_ok=True);os.makedirs(OUT,exist_ok=True)
 def rd(f):
@@ -8,9 +11,9 @@ def rd(f):
 def wr(f,y):
     w=wave.open(f,'wb');w.setparams((1,2,sr,0,'NONE',''));w.writeframes((np.clip(y,-1,1)*32767).astype('<i2').tobytes());w.close()
 def voice(i):
-    slug,sc=R[i-1];segs=[s['say'] for s in sc];text='\n\n'.join(segs);f=f'n/{i}.json'
+    slug,sc=R[i-1];segs=[spell(s['say']) for s in sc];vid=MALE if LEAD[i][0] in 'ma' else FEMALE;text='\n\n'.join(segs);f=f'n/{i}.json'
     if not os.path.exists(f):
-        c=subprocess.run(['curl','-s','-m','100','-D',f+'.h','-o',f+'.t','-w','%{http_code}','-X','POST','https://api.elevenlabs.io/v1/text-to-speech/3jxi1CZwNEucz07D3nOw/with-timestamps?output_format=mp3_44100_128','-H','content-type: application/json','-d',json.dumps({'text':text,'model_id':'eleven_v4','language_code':'ms','voice_settings':{'stability':.5,'similarity_boost':.75}})],capture_output=True,text=True).stdout
+        c=subprocess.run(['curl','-s','-m','100','-D',f+'.h','-o',f+'.t','-w','%{http_code}','-X','POST',f'https://api.elevenlabs.io/v1/text-to-speech/{vid}/with-timestamps?output_format=mp3_44100_128','-H','content-type: application/json','-d',json.dumps({'text':text,'model_id':'eleven_v4','language_code':'ms','voice_settings':{'stability':.5,'similarity_boost':.75}})],capture_output=True,text=True).stdout
         if c!='200': return i,c,open(f+'.t').read()[:200] if os.path.exists(f+'.t') else ''
         os.rename(f+'.t',f)
     d=json.load(open(f));A=d['alignment'];S,E=A['character_start_times_seconds'],A['character_end_times_seconds']
@@ -24,7 +27,7 @@ def voice(i):
         if k: st.append(S[ws[0][1]]-off-.2)
         g=[]
         for j,(w,a,b) in enumerate(ws):
-            g.append(dict(t=w.rstrip('.,'),a=round(S[a]-off,3),e=round(E[b]-off,3)))
+            g.append(dict(t=show(w.rstrip('.,')),a=round(S[a]-off,3),e=round(E[b]-off,3)))
             if w not in('Infinity','Probiotics') and (len(g)>=4 or sum(len(q['t']) for q in g)>17 or re.search(r'[.,?!]$',w) and len(g)>1) or j==len(ws)-1:
                 cap.append(dict(a=g[0]['a']-.05,b=g[-1]['e']+.12,w=g));g=[]
         p+=len(s)+2
@@ -47,5 +50,5 @@ def build(i):
     shutil.rmtree(d);return i,J['slug'],N,f'{os.path.getsize(o)/1e6:.1f}MB'
 if __name__=='__main__':
     ids=[int(x) for x in sys.argv[2].split(',')] if ',' in sys.argv[2] or '-' not in sys.argv[2] else list(range(int(sys.argv[2].split('-')[0]),int(sys.argv[2].split('-')[1])+1))
-    with cf.ThreadPoolExecutor(2) as e:
+    with cf.ThreadPoolExecutor(3 if sys.argv[1]=="voice" else 2) as e:
         for r in e.map({'voice':voice,'build':build}[sys.argv[1]],ids): print(*r,flush=True)
