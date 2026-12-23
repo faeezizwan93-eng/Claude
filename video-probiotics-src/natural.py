@@ -13,6 +13,8 @@ V={'4':('i2.html','video-semak-label-suplemen',[0,3.4,8.6,13.8,19.6,24.1,28.5],[
 ["[curious] Korang simpan suplemen kat mana eh? Harap-harap, bukan kat tiga tempat ni.","Satu, dalam kereta. Tengah hari kan panas gila, isi dia boleh rosak.","Dua, dalam bilik air. Tempat tu lembap, jadi isi dia pun cepat rosak.","Tiga, suka tukar bekas. [sighs] Nanti tarikh luput dia, arahan dia, semua dah hilang.","Senang je, simpan kat tempat kering, redup, jauh dari anak-anak. Ikut je label dia.","[warmly] Cuba cek kat rumah sekarang. Share dengan family korang sekali."]),
 '9':('i9.html','video-suku-suku-separuh',T7,[4.2,4.8,5.8,9.2,9.6,10.8,14.2,14.6,15.8,19.6,20.8,21.6,25.1,25.8],
 ["[curious] Cuba tengok pinggan korang. Nasi, banyak... [chuckles] sayur mana?","Senang je nak ingat. Suku pinggan, nasi. Mi, roti, ubi pun boleh.","Suku lagi, protein. Ikan ke, ayam ke, telur, tempe, pilih je.","Separuh lagi, sayur dengan buah. Haa, yang ni la, ramai selalu lupa.","Jadi ingat eh. Suku, suku, separuh. Lepas tu, minum air kosong.","[warmly] Cuba malam ni, satu pinggan je dulu. Simpan video ni, okay?"])}
+V['10']=(None,'video-infinity-jangan-beli-dulu',None,None,
+["[curious] Eh, jangan tekan beg kuning tu dulu. Tengok ni sampai habis.","Ni Infinity Probiotics Plus. Satu botol, ada tiga puluh kapsul.","Cuba tengok label dia. Enam jenis bakteria baik, campur sekali dengan inulin, sejenis serat.","Cara makan pun senang. Orang dewasa, sebiji je sehari, lepas makan.","Maksudnya, satu botol cukup untuk sebulan. [chuckles] Tak payah nak bancuh-bancuh.","[warmly] Haa, sekarang baru boleh tekan beg kuning. Tengok harga dia, baca label dulu, okay?"])
 def rd(f):
     w=wave.open(f);return np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768
 def wr(f,y):
