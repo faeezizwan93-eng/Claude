@@ -168,7 +168,7 @@ function titleCard(sc,i,n,t,s,ins){const p=ins?1:back(P(t,s+.12,.4));return g(54
 function caption(t){const q=SP.cap.find(c=>t>=c.a&&t<c.b);if(!q)return'';const z=56,w=q.w.map(x=>mw(x.t,z)),sp=15,tot=w.reduce((a,b)=>a+b)+sp*(w.length-1),k=Math.min(1,900/tot);let x=-tot/2,r=rc(-tot/2-36,-50,tot+72,96,48,'#1B1436ee');q.w.forEach((o,i)=>{r+=tx(o.t,x+w[i]/2,17,z,t>=o.a-.03&&t<(q.w[i+1]?q.w[i+1].a-.03:q.b)?C.yel:'#fff');x+=w[i]+sp});return g(540,1455,k,0,r)}
 let SP;const setSpec=s=>{SP=s};
 // real product footage: rl[scene]=[clip, frames, first frame, zoom]; plays forward then back so it never runs out
-const real=(q,u)=>{const[c,n,o,z]=q,m=2*n-2;let k=(o+Math.max(0,Math.round(u*30)))%m;if(k>=n)k=m-k;return `<image href="rf/${c}/${String(k+1).padStart(4,'0')}.jpg" x="${W/2-W*z/2}" y="${H/2-H*z/2}" width="${W*z}" height="${H*z}" preserveAspectRatio="xMidYMid slice"/>`};
+const real=(q,u)=>{const[c,n,o,z]=q,m=2*n-2;let k=(o+Math.max(0,Math.round(u*30)))%m;if(k>=n)k=m-k;return `<image href="rg/${c}/${String(k+1).padStart(4,'0')}.jpg" x="${W/2-W*z/2}" y="${H/2-H*z/2}" width="${W*z}" height="${H*z}" preserveAspectRatio="xMidYMid slice"/>`};
 function scene(i,t){const sc=SP.sc[i],s=SP.st[i],e=SP.st[i+1];if(SP.rl&&SP.rl[i])return real(SP.rl[i],t-s)+(i==SP.sc.length-1?draw(['beg@850,1160,1.1'],t,s,e,false):'')+titleCard(sc,i,SP.sc.length,t,s,i==0);return BG[sc.b](t)+draw(sc.v,t,s,e,i==0)+titleCard(sc,i,SP.sc.length,t,s,i==0)}
 function render(t){let i=SP.sc.length-1;while(SP.st[i]>t)i--;const p=P(t,SP.st[i],.34);let r;
  if(i&&p<1){const d=io(p)*W;r=`<g transform="translate(${-d} 0)">${scene(i-1,t)}</g><g transform="translate(${W-d} 0)"><svg width="${W}" height="${H}">${scene(i,t)}</svg></g>`}else r=scene(i,t);

@@ -10,12 +10,13 @@ def rd(f):
     w=wave.open(f);return np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768
 def wr(f,y):
     w=wave.open(f,'wb');w.setparams((1,2,sr,0,'NONE',''));w.writeframes((np.clip(y,-1,1)*32767).astype('<i2').tobytes());w.close()
-NF=json.load(open('rf/n.json'));KL=list(NF)
-def footage(i,sc):   # the real product in the product scene and in the closing scene, never the same clip twice in a video
+NF=json.load(open('rg/n.json'));KL=list(NF)   # label, kapsul, seal, kotakd are video; fbotol, fkotak are photos with a slow zoom
+def footage(i,sc):   # real product in the product scene (always video) and in the closing scene, never the same shot twice in a video
     p=next(k for k,s in enumerate(sc) if s['g']=='PRODUK' or 'Infinity' in s['say'])
-    a='kotak' if 'otak putih' in sc[p]['say'] else ['depan','kotak','isi','putar'][i%4]
-    b=[c for c in KL if c!=a][(i*3+i//4)%7]
-    return {p:[a,NF[a],(i*7)%20,1+.04*(i%4)],len(sc)-1:[b,NF[b],(i*11)%30,1+.05*(i%3)]}
+    a='kotakd' if 'otak putih' in sc[p]['say'] else ['label','kapsul','kotakd','label','seal'][i%5]
+    box=a=='kotakd';o=[c for c in KL if c!=a and not(box and c=='fkotak') and not(a=='label' and c=='fbotol')]
+    b=o[(i//5)%len(o)]
+    return {p:[a,NF[a],0,1+.03*(i%4)],len(sc)-1:[b,NF[b],0,1+.03*(i%3)]}
 def voice(i):
     slug,sc=R[i-1];segs=[spell(s['say']) for s in sc];vid=MALE if LEAD[i][0] in 'ma' else FEMALE;text='\n\n'.join(segs);f=f'n/{i}.json'
     if not os.path.exists(f):
